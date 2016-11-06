@@ -40,6 +40,8 @@ I want to guide the team into delivering a product that is representative of the
 9. Validate the prototype with users
 10. Rinse and repeat
 
+# Stakeholder Touchpoints
+
 | Who                                                                            | How                                         | When                                |
 |--------------------------------------------------------------------------------|---------------------------------------------|-------------------------------------|
 | Project team (myself)                                                          | Talk to myself in the mirror                | Every morning at 7:30 AM            |
