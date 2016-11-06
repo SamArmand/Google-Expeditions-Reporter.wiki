@@ -1,4 +1,4 @@
 Welcome to the Google-Expeditions-Company-Challenge wiki!
 
 
-![](Google-Expeditions-Company-Challenge/Artifacts/SystemDiagram.png)
+![](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/SystemDiagram.png?raw=true)
