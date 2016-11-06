@@ -5,6 +5,6 @@
 
 ## Wedges
 
-* Allowing the teacher to view relevant information about a student's activity.
+* Allowing the teacher to view relevant information about a student's activity
 
 * Obtaining relevant data from VR devices to display to the teacher
