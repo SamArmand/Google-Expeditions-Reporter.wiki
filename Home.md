@@ -28,8 +28,8 @@ I want to guide the team into delivering a product that is representative of the
 3. Mock up the interface
 4. Gather Assets
 5. Start coding
-6. Implement only the designed interaction
-7. Stop coding
+6. Implement **only** the designed interaction
+7. **Stop** coding
 8. Test
 9. Validate the prototype with users
 10. Rinse and repeat
