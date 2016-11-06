@@ -39,3 +39,10 @@ I want to guide the team into delivering a product that is representative of the
 8. Test
 9. Validate the prototype with users
 10. Rinse and repeat
+
+| Who                                                                            | How                                         | When                                |
+|--------------------------------------------------------------------------------|---------------------------------------------|-------------------------------------|
+| Project team (myself)                                                          | Talk to myself in the mirror                | Every morning at 7:30 AM            |
+| Course administrators (Greg, Leland, J)                                        | Email progress reports; presentations       | Weekly; when required               |
+| Subject matter experts (Cornell Tech students with knowledge of VR and EdTech) | Interview and have them try a new prototype | Whenever a new feature is developed |
+| Teacher and students at a school                                               | Interview and have them try a new prototype | As needed throughout the semester   |
