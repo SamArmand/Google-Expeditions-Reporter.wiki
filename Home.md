@@ -20,3 +20,16 @@
 I’ve never worked on a VR project before. This is a great opportunity for me to explore a completely new field in technology while simultaneously delivering a proof-of-concept which can eventually benefit both Google and the education sector.
 
 I want to guide the team into delivering a product that is representative of their true potential - something that they will be proud to have created - not just a quick demo of something that already exists.
+
+# Development Process
+
+1. Design a UX Wireframe
+2. Sketch the user flow
+3. Mock up the interface
+4. Gather Assets
+5. Start coding
+6. Implement only the designed interaction
+7. Stop coding
+8. Test
+9. Validate the prototype with users
+10. Rinse and repeat
