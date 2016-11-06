@@ -15,6 +15,12 @@
 2. **Students** _apply_ what they learned on the **VR devices**.
 3. The **teacher** _monitors_ relevant information on each **student**'s activity in the VR space.
 
+## Narrative
+
+A teacher teaches her students a class. She asks if they all understood. They automatically respond "yes". She asks if anyone has any questions. "No", they respond, almost robotically.
+
+Without assessment, there is no way to know whether students have truly grasped the knowledge. VR allows for quick assessment of the learned skills in a virtual reality setting. A teacher can then monitor their activity to truly determine who grasped the knowledge, and who did not.
+
 # Goals
 
 I’ve never worked on a VR project before. This is a great opportunity for me to explore a completely new field in technology while simultaneously delivering a proof-of-concept which can eventually benefit both Google and the education sector.
