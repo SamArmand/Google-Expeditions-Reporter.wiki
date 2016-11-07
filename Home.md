@@ -40,6 +40,10 @@ I want to guide the team into delivering a product that is representative of the
 9. Validate the prototype with users
 10. Rinse and repeat
 
+# Architecture Diagram
+
+![Architecture Diagram](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/ArchitectureDiagram.png)
+
 # Stakeholder Touchpoints
 
 | Who                                                                            | How                                         | When                                |
