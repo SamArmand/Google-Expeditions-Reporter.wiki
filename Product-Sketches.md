@@ -1,3 +1,5 @@
+Red dots indicate Super Votes
+
 # Product Sketch 1
 
 ![Product Sketch 1](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/ProductSketch1.png)
