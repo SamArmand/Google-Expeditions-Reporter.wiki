@@ -21,7 +21,7 @@ After the last two [product sketches](https://github.com/SamArmand/Google-Expedi
 
 ### Converged User Story
 
-The **teacher** _monitors_ relevant information on **student** activity in the VR space that was collected while they were using the VR devices to apply what they had learned in class.
+The **teacher** _monitors_ relevant information on **student** activity in the VR space that was collected while they were using the VR devices to _apply_ what they had learned in class.
 
 ## Narrative
 
