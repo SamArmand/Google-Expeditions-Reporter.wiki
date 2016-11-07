@@ -11,9 +11,17 @@
 
 ## User Stories
 
+These are three user stories that are visible from the [system diagram](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#system-diagram).
+
 1. The **teacher** _teaches_ the **students** the lesson in class.
 2. **Students** _apply_ what they learned on the **VR devices**.
-3. The **teacher** _monitors_ relevant information on each **student**'s activity in the VR space.
+3. The **teacher** _monitors_ relevant information on **student** activity in the VR space.
+
+After the last two [product sketches](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki/Product-Sketches), we can see that, while the third user story is the most relevant, we absolutely need to merge it with some aspect of the second user story in order to form a narrative complete product.
+
+### Converged User Story
+
+The **teacher** _monitors_ relevant information on **student** activity in the VR space that was collected while they were using the VR devices to apply what they had learned in class.
 
 ## Narrative
 
