@@ -29,6 +29,10 @@ A teacher teaches her students a class. She asks if they all understood. They au
 
 Without assessment, there is no way to know whether students have truly grasped the knowledge. VR allows for quick assessment of the learned skills in a virtual reality setting. A teacher can then monitor their activity to truly determine who grasped the knowledge, and who did not.
 
+# Product Loop
+
+![Product Loop](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/ProductLoop.png)
+
 # Goals
 
 I’ve never worked on a VR project before. This is a great opportunity for me to explore a completely new field in technology while simultaneously delivering a proof-of-concept which can eventually benefit both Google and the education sector.
