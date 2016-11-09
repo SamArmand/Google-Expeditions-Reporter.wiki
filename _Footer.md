@@ -1,0 +1,1 @@
+This project is part of academic requirements at Cornell Tech for the 2016-2017 academic year and is in no way affiliated with Google or its parent, Alphabet. 
