@@ -96,7 +96,7 @@ I want to guide the team into delivering a product that is representative of the
 
 [top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
 
-# Market Sizing
+# Market Size
 
 Global education expenditure is at about $5T annually. Only about 2% of education is digitized. The educational technology (EdTech) industry is expected to grow 17% annually to $252B by 2020.
 
