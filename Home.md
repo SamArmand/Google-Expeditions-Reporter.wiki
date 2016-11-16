@@ -64,3 +64,36 @@ I want to guide the team into delivering a product that is representative of the
 | Course administrators <br/> (Greg, Leland, J, Sonia)                                        | Email progress reports <br/> Presentations       | Weekly <br/> When required               |
 | Subject matter experts <br/> (Cornell Tech students with knowledge of VR and EdTech) | Interview and have them try a new prototype | Whenever a new feature is developed |
 | Teacher and students at a school                                               | Interview and have them try a new prototype | As needed throughout the semester   |
+
+# Market Sizing
+
+Global education expenditure is at about $5T annually. Only about 2% of education is digitized. The educational technology (EdTech) industry is expected to grow 17% annually to $252B by 2020.
+
+Due to the current state of the Google Expeditions platform, we will focus on elementary, secondary, and combined schools in the USA, disregarding special-needs and vocational schools.
+
+There are **97,369** public schools and **30,861** private schools (2012 est.) in the USA. Out of the public schools, **68.52%** are **elementary**, **24.94%** are **secondary**, and **6.54%** are **combined**.
+We will assume that the same ratio applies to private schools.
+
+**Source:** [US Department of Education](https://nces.ed.gov/programs/digest/d14/tables/dt14_105.50.asp) 
+
+Average class sizes vary at about **26** students in elementary schools, **24** students in secondary schools, and **19** in combined schools.
+
+**Source:** [US Department of Education](https://nces.ed.gov/surveys/sass/tables/sass1112_2013314_t1s_007.asp)
+
+The Google Expeditions classroom kit is sold on Best Buy Education.
+
+[image]
+
+**Source:** [Best Buy](http://www.bestbuy.com/site/clp/googleexpeditions/pcmcat748302046351.c?id=pcmcat748302046351&utm_source=ExpWeb&utm_medium=web)
+
+Due to the average classroom sizes, we assume that elementary and secondary schools will buy 30-student kits and combined schools will buy 20-student kits. We also assume that extra devices and Google Cardboard viewers are available for classes that vary in size.
+
+Apart from equipment sales, Google has yet to monetize the Google Expeditions platform. Based on application prices in **App Store** (iOS) and **Google Play** (Android), other digital education platforms such as **[Amplify](https://www.amplify.com/)**, and premium content on **[TES](https://www.tes.com/us)**, we estimate schools to spend an average of **$100 per device per year**. This revenue is assumed to be received in-full by Google, as they will likely be the first to publish content, as they are currently doing with Google Expeditions.
+
+[MarketSize.png]
+
+The dollar value of the market size for this platform is about **$596,542,000**. If we estimate it within the Google Expeditions platform as a whole, then the platform's market size is estimated to be about **$2,045,807,562**.
+
+
+
+
