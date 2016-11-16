@@ -129,19 +129,25 @@ The dollar value of the market size for this platform is about **$596,542,000**.
 
 # Go-to-Market Strategy
 
-
+## Market Size
 
 At first glance, the total market size seems rather small for this new feature, especially since Google would need close to 100% market penetration only to reach the $0.5B mark. If we factor in the sales of Google Expeditions classroom kits as well as additional devices and viewers, and then add to all that the possibility of Google monetizing the Expeditions platform through the sale of third-party content, this figure will rise dramatically.
 
-This product concept should not be viewed as a stand-alone product but rather as an extension of the Google Expeditions platform. As such, demonstrating the use of this reporting feature through another tour similar to the [Google Expeditions Pioneer Program](https://www.google.co.uk/edu/pioneer-program/), Google will be able to reach multiple institutions and get them to try out the system in the classroom. Google owns the most used search engine in the world, Google Search, as well as the most successful advertising platform in the world, **Google Adwords**, which will make it easier (and cheaper) to spread the word.
+## Actions to Take
 
-The success of this product's entry to the market will depend on content availability and quality. Google can likely develop some content to start with, however it is important that third-party developers start developing good content in order to generate repeated business and a justify the value proposition. Google already has a network of [partners](https://www.google.com/edu/expeditions/partners/) developing the current content on Google Expeditions, however they should probably start distributing software developing kits (SDKs) for Google Expeditions to unaffiliated software developers and content creators, possibly video game developers.
+This product concept should not be viewed as a stand-alone product but rather as an extension of the Google Expeditions platform. As such, demonstrating the use of this reporting feature through another tour similar to the [Google Expeditions Pioneer Program](https://www.google.co.uk/edu/pioneer-program/), Google will be able to reach multiple institutions and get them to try out the system in the classroom. 
 
-It is rather difficult to market this product to public schools that have limited control over curriculum and equipment budgets, therefore the bulk of marketing efforts will be placed on **private schools**, particularly those with a **strong STEM focus**. This can be viewed as a **Business-to-Business** strategy.
+Google owns the most used search engine in the world, **[Google Search](https://www.google.com/)**, as well as the most successful advertising platform in the world, **[Google AdWords](https://adwords.google.com/)**, which will make it easier (and cheaper) to spread the word. Both these advertising platforms should be utilized.
 
-Other possible early adopter groups are **homeschool** or **distance learning** students. Since this particular feature is being built to work with a cloud-based infrastructure, there is no need for the instructor and student to be on the same WiFi network or even anywhere near each other! This is a **Business-to-Consumer** strategy.
+The success of this product's entry to the market will depend on content availability and quality. Google can likely develop some content to start with, however it is important that third-party developers start developing good content in order to generate repeated business and a justify the value proposition. Google already has a network of [partners](https://www.google.com/edu/expeditions/partners/) developing the current content on Google Expeditions, however they should probably start distributing software development kits (SDKs) for Google Expeditions to unaffiliated software developers and content creators, possibly video game developers.
+
+The salesforce partnership with Best Buy can continue in order to facilitate the sale of Google Expeditions Kits. Although, Google may want to consider vertically integrating distribution since this new feature can eventually be integrated into its already existing [Google for Education](https://www.google.com/edu/) campaign. 
+
+## Early Adopters
+
+It is rather difficult to acquire public schools as early adopters due to their management's limited control over curriculum and equipment budgets, therefore the bulk of marketing efforts will be placed on **private schools**, particularly those with a **strong STEM focus**.
+
+Other possible early adopter groups are **homeschool** or **distance learning** students. Since this particular feature is being built to work with a cloud-based infrastructure, there is no need for the instructor and student to be on the same WiFi network or even anywhere near each other!
 
 VR video game developers looking to expand into the EdTech space will be provided with the opportunity to do so.
-
-
 
