@@ -82,9 +82,9 @@ Average class sizes vary at about **26** students in elementary schools, **24** 
 
 The Google Expeditions classroom kit is sold on Best Buy Education.
 
-![BestBuy](Google-Expeditions-Company-Challenge/Artifacts/BestBuy_GEKits.png)
+![BestBuy](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/BestBuy_GEKits.png)
 
-**Source:** [Best Buy](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/BestBuy_GEKits.png)
+**Source:** [Best Buy](http://www.bestbuy.com/site/clp/googleexpeditions/pcmcat748302046351.c?id=pcmcat748302046351)
 
 Due to the average classroom sizes, we assume that elementary and secondary schools will buy 30-student kits and combined schools will buy 20-student kits. We also assume that extra devices and Google Cardboard viewers are available for classes that vary in size.
 
