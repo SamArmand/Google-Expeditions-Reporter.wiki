@@ -1,20 +1,20 @@
-* [System Diagram](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#system-diagram)
+* [System Diagram](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#system-diagram)
     * [Wedges](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#wedges)
     * [User Stories](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#user-stories)
         * [Converged User Story](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#converged-user-story)
-    * [Narrative](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#narrative)
-* [Product Loop](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#product-loop)
-* [Goals](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#goals)
-* [Development Process](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#development-process)
-* [Architecture Diagram](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#architecture-diagram)
-* [Stakeholder Touchpoints](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#stakeholder-touchpoints)
+    * [Narrative](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#narrative)
+* [Product Loop](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#product-loop)
+* [Goals](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#goals)
+* [Development Process](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#development-process)
+* [Architecture Diagram](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#architecture-diagram)
+* [Stakeholder Touchpoints](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#stakeholder-touchpoints)
 * [Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size)
 
 # System Diagram
 
-![](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/SystemDiagram.png?raw=true)
+![](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/SystemDiagram.png?raw=true)
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## Wedges
 
@@ -22,11 +22,11 @@
 
 * Obtaining relevant data from VR devices to display to the teacher
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## User Stories
 
-These are three user stories that are visible from the [system diagram](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#system-diagram).
+These are three user stories that are visible from the [system diagram](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#system-diagram).
 
 1. The **teacher** _teaches_ the **students** the lesson in class.
 2. **Students** _apply_ what they learned on the **VR devices**.
@@ -34,13 +34,13 @@ These are three user stories that are visible from the [system diagram](https://
 
 After the last two [product sketches](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki/Product-Sketches), we can see that, while the third user story is the most relevant, we absolutely need to merge it with some aspect of the second user story in order to form a narrative complete product.
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ### Converged User Story
 
 The **teacher** _monitors_ relevant information on **student** activity in the VR space that was collected while they were using the VR devices to _apply_ what they had learned in class.
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## Narrative
 
@@ -48,13 +48,13 @@ A teacher teaches her students a class. She asks if they all understood. They au
 
 Without assessment, there is no way to know whether students have truly grasped the knowledge. VR allows for quick assessment of the learned skills in a virtual reality setting. A teacher can then monitor their activity to truly determine who grasped the knowledge, and who did not.
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 # Product Loop
 
-![Product Loop](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/ProductLoop.png)
+![Product Loop](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/ProductLoop.png)
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reportere/wiki)
 
 # Goals
 
@@ -62,7 +62,7 @@ I’ve never worked on an EdTech (or VR) project before. This is a great opportu
 
 I want to guide the team into delivering a product that is representative of their true potential - something that they will be proud to have created - not just a quick demo of something that already exists.
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 # Development Process
 
@@ -77,13 +77,13 @@ I want to guide the team into delivering a product that is representative of the
 9. Validate the prototype with users
 10. Rinse and repeat
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 # Architecture Diagram
 
-![Architecture Diagram](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/ArchitectureDiagram.png)
+![Architecture Diagram](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/ArchitectureDiagram.png)
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 # Stakeholder Touchpoints
 
@@ -94,7 +94,7 @@ I want to guide the team into delivering a product that is representative of the
 | Subject matter experts <br/> (Cornell Tech students with knowledge of VR and EdTech) | Interview and have them try a new prototype | Whenever a new feature is developed |
 | Teacher and students at a school                                               | Interview and have them try a new prototype | As needed throughout the semester   |
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 # Market Size
 
@@ -113,7 +113,7 @@ Average class sizes vary at about **26** students in elementary schools, **24** 
 
 The Google Expeditions classroom kit is sold on Best Buy Education.
 
-![BestBuy](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/BestBuy_GEKits.png)
+![BestBuy](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/BestBuy_GEKits.png)
 
 **Source:** [Best Buy](http://www.bestbuy.com/site/clp/googleexpeditions/pcmcat748302046351.c?id=pcmcat748302046351)
 
@@ -121,11 +121,11 @@ Due to the average classroom sizes, we assume that elementary and secondary scho
 
 Apart from equipment sales, Google has yet to monetize the Google Expeditions platform. Based on application prices in **App Store** (iOS) and **Google Play** (Android), other digital education platforms such as **[Amplify](https://www.amplify.com/)**, and premium content on **[TES](https://www.tes.com/us)**, we estimate schools to spend an average of **$100 per device per year**. This revenue is assumed to be received in-full by Google, as they will likely be the first to publish content, as they are currently doing with Google Expeditions.
 
-![Market Size](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/MarketSize.png)
+![Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/MarketSize.png)
 
 The dollar value of the market size for this platform is about **$596,542,000**. If we estimate it within the Google Expeditions platform as a whole, then the platform's market size is estimated to be about **$2,045,807,562**.
 
-[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 # Go-to-Market Strategy
 
