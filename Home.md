@@ -84,13 +84,13 @@ The Google Expeditions classroom kit is sold on Best Buy Education.
 
 ![BestBuy](Google-Expeditions-Company-Challenge/Artifacts/BestBuy_GEKits.png)
 
-**Source:** [Best Buy](http://www.bestbuy.com/site/clp/googleexpeditions/pcmcat748302046351.c?id=pcmcat748302046351&utm_source=ExpWeb&utm_medium=web)
+**Source:** [Best Buy](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/BestBuy_GEKits.png)
 
 Due to the average classroom sizes, we assume that elementary and secondary schools will buy 30-student kits and combined schools will buy 20-student kits. We also assume that extra devices and Google Cardboard viewers are available for classes that vary in size.
 
 Apart from equipment sales, Google has yet to monetize the Google Expeditions platform. Based on application prices in **App Store** (iOS) and **Google Play** (Android), other digital education platforms such as **[Amplify](https://www.amplify.com/)**, and premium content on **[TES](https://www.tes.com/us)**, we estimate schools to spend an average of **$100 per device per year**. This revenue is assumed to be received in-full by Google, as they will likely be the first to publish content, as they are currently doing with Google Expeditions.
 
-![BestBuy](Google-Expeditions-Company-Challenge/Artifacts/MarketSize.png)
+![BestBuy](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/MarketSize.png)
 
 The dollar value of the market size for this platform is about **$596,542,000**. If we estimate it within the Google Expeditions platform as a whole, then the platform's market size is estimated to be about **$2,045,807,562**.
 
