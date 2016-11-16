@@ -14,6 +14,8 @@
 
 ![](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/blob/master/Artifacts/SystemDiagram.png?raw=true)
 
+[top](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki)
+
 ## Wedges
 
 * Allowing the teacher to view relevant information about a student's activity
