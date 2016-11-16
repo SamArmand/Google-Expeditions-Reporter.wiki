@@ -8,7 +8,7 @@
 * [Development Process](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#development-process)
 * [Architecture Diagram](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#architecture-diagram)
 * [Stakeholder Touchpoints](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#stakeholder-touchpoints)
-* [Market Sizing](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#market-sizing)
+* [Market Size](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki#market-size)
 
 # System Diagram
 
