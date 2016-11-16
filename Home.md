@@ -9,6 +9,7 @@
 * [Architecture Diagram](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#architecture-diagram)
 * [Stakeholder Touchpoints](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#stakeholder-touchpoints)
 * [Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size)
+* [Go-To-Market Strategy](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size)
 
 # System Diagram
 
@@ -129,11 +130,15 @@ The dollar value of the market size for this platform is about **$596,542,000**.
 
 # Go-to-Market Strategy
 
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
+
 ## Market Size
 
 At first glance, the total market size seems rather small for this new feature, especially since Google would need close to 100% market penetration only to reach the $0.5B mark. If we factor in the sales of Google Expeditions classroom kits as well as additional devices and viewers, and then add to all that the possibility of Google monetizing the Expeditions platform through the sale of third-party content, this figure will rise dramatically.
 
 This estimate of market size is very conservatively only considering US operations. Since Google Expeditions has extended its reach to the United Kingdom, and support for more languages is being added, Google Expeditions may sell quite well outside the US.
+
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## Actions to Take
 
@@ -145,6 +150,8 @@ The success of this product's entry to the market will depend on content availab
 
 The salesforce partnership with Best Buy can continue in order to facilitate the sale of Google Expeditions Kits. Although, Google may want to consider vertically integrating distribution since this new feature can eventually be integrated into its already existing [Google for Education](https://www.google.com/edu/) campaign. 
 
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
+
 ## Early Adopters
 
 It is rather difficult to acquire public schools as early adopters due to their management's limited control over curriculum and equipment budgets, therefore the bulk of marketing efforts will be placed on **private schools**, particularly those with a **strong STEM focus**.
@@ -153,3 +160,4 @@ Other possible early adopter groups are **homeschool** or **distance learning** 
 
 VR video game developers looking to expand into the EdTech space will be provided with the opportunity to do so.
 
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
