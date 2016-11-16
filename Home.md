@@ -133,6 +133,8 @@ The dollar value of the market size for this platform is about **$596,542,000**.
 
 At first glance, the total market size seems rather small for this new feature, especially since Google would need close to 100% market penetration only to reach the $0.5B mark. If we factor in the sales of Google Expeditions classroom kits as well as additional devices and viewers, and then add to all that the possibility of Google monetizing the Expeditions platform through the sale of third-party content, this figure will rise dramatically.
 
+This estimate of market size is very conservatively only considering US operations. Since Google Expeditions has extended its reach to the United Kingdom, and support for more languages is being added, Google Expeditions may sell quite well outside the US.
+
 ## Actions to Take
 
 This product concept should not be viewed as a stand-alone product but rather as an extension of the Google Expeditions platform. As such, demonstrating the use of this reporting feature through another tour similar to the [Google Expeditions Pioneer Program](https://www.google.co.uk/edu/pioneer-program/), Google will be able to reach multiple institutions and get them to try out the system in the classroom. 
