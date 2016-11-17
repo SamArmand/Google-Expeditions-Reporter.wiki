@@ -11,7 +11,8 @@
 * [Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size)
 * [Go-To-Market Strategy](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size)
     * [Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size-1)
-    * 
+    * [Actions to Take](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#actions-to-take)
+    * [Early Adopters](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#early-adopters)
 
 # System Diagram
 
