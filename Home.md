@@ -127,7 +127,7 @@ Apart from equipment sales, Google has yet to monetize the Google Expeditions pl
 
 ![Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/MarketSize.png)
 
-The dollar value of the market size for this platform is about **$596,542,000**. If we estimate it within the Google Expeditions platform as a whole, then the platform's market size is estimated to be about **$2,045,807,562**.
+The dollar value of the market size for this platform is about **$596,542,000**. If we estimate it within the Google Expeditions platform as a whole, then the platform's market size is estimated to be about **$2,642,349,562**.
 
 [top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
