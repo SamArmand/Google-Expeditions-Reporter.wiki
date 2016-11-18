@@ -13,6 +13,7 @@
     * [Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size-1)
     * [Actions to Take](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#actions-to-take)
     * [Early Adopters](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#early-adopters)
+* [5Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es.svg)
 
 # System Diagram
 
