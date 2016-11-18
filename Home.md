@@ -13,7 +13,7 @@
     * [Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size-1)
     * [Actions to Take](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#actions-to-take)
     * [Early Adopters](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#early-adopters)
-* [5Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es.svg)
+* [5 Es](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#5es)
 
 # System Diagram
 
@@ -166,6 +166,6 @@ VR video game developers looking to expand into the EdTech space will be provide
 
 [top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
-# 5Es
+# 5 Es
 
-![5Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es.svg)
+![5 Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es.png)
