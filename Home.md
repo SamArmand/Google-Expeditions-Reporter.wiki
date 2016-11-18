@@ -168,3 +168,4 @@ VR video game developers looking to expand into the EdTech space will be provide
 
 # 5Es
 
+![5Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es.svg)
