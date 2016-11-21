@@ -187,3 +187,6 @@ VR video game developers looking to expand into the EdTech space will be provide
 ### Extend
 
 ![5 Es Extend](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Extend.png)
+
+# Narrative-Complete Product
+
