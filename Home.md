@@ -201,3 +201,5 @@ VR video game developers looking to expand into the EdTech space will be provide
 # Narrative-Complete Product
 
 [top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
+
+![Chemistry VR](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/ChemistryVR.gif)
