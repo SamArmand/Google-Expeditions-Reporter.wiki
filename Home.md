@@ -13,7 +13,11 @@
     * [Market Size](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#market-size-1)
     * [Actions to Take](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#actions-to-take)
     * [Early Adopters](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#early-adopters)
-* [5 Es](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#5-es)
+* [TUX Map](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#tux-map)
+    * [5 Es](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#5-es)
+        * [Enter](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#enter)
+        * [Engage](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#engage)
+        * [Extend](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki#extend)
 
 # System Diagram
 
