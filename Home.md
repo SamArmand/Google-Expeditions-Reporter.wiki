@@ -23,15 +23,11 @@
 
 ![](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/SystemDiagram.png?raw=true)
 
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
-
 ## Wedges
 
 * Allowing the teacher to view relevant information about a student's activity
 
 * Obtaining relevant data from VR devices to display to the teacher
-
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## User Stories
 
@@ -43,13 +39,9 @@ These are three user stories that are visible from the [system diagram](https://
 
 After the last two [product sketches](https://github.com/SamArmand/Google-Expeditions-Company-Challenge/wiki/Product-Sketches), we can see that, while the third user story is the most relevant, we absolutely need to merge it with some aspect of the second user story in order to form a narrative complete product.
 
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
-
 ### Converged User Story
 
 The **teacher** _monitors_ relevant information on **student** activity in the VR space that was collected while they were using the VR devices to _apply_ what they had learned in class.
-
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## Narrative
 
@@ -138,15 +130,11 @@ The dollar value of the market size for this platform is about **$596,542,000**.
 
 # Go-to-Market Strategy
 
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
-
 ## Market Size
 
 At first glance, the total market size seems rather small for this new feature, especially since Google would need close to 100% market penetration only to reach the $0.5B mark. If we factor in the sales of Google Expeditions classroom kits as well as additional devices and viewers, and then add to all that the possibility of Google monetizing the Expeditions platform through the sale of third-party content, this figure will rise dramatically.
 
 This estimate of market size is very conservatively only considering US operations. Since Google Expeditions has extended its reach to the United Kingdom, and support for more languages is being added, Google Expeditions may sell quite well outside the US.
-
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## Actions to Take
 
@@ -157,8 +145,6 @@ Google owns the most used search engine in the world, **[Google Search](https://
 The success of this product's entry to the market will depend on content availability and quality. Google can likely develop some content to start with, however it is important that third-party developers start developing good content in order to generate repeated business and a justify the value proposition. Google already has a network of [partners](https://www.google.com/edu/expeditions/partners/) developing the current content on Google Expeditions, however they should probably start distributing software development kits (SDKs) for Google Expeditions to unaffiliated software developers and content creators, possibly video game developers.
 
 The salesforce partnership with Best Buy can continue in order to facilitate the sale of Google Expeditions Kits. Although, Google may want to consider vertically integrating distribution since this new feature can eventually be integrated into its already existing [Google for Education](https://www.google.com/edu/) campaign. 
-
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## Early Adopters
 
@@ -172,13 +158,9 @@ VR video game developers looking to expand into the EdTech space will be provide
 
 # TUX Map
 
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
-
 ## 5 Es
 
 ![5 Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-All.png)
-
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ### Enter
 
@@ -190,8 +172,6 @@ VR video game developers looking to expand into the EdTech space will be provide
 
 ![5 Es Engage](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Engage.png)
 
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
-
 ### Extend
 
 ![5 Es Extend](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Extend.png)
@@ -199,8 +179,6 @@ VR video game developers looking to expand into the EdTech space will be provide
 [top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 # Narrative-Complete Product
-
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
 ## VR Application
 
@@ -213,3 +191,5 @@ VR video game developers looking to expand into the EdTech space will be provide
 ## Google Expeditions Reporter App
 
 ![Google Expeditions Reporter](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/GoogleExpeditionsReporterDemo.gif)
+
+[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
