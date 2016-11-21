@@ -205,3 +205,5 @@ VR video game developers looking to expand into the EdTech space will be provide
 ![Chemistry VR](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/ChemistryVR.gif)
 
 ![Firebase](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/Firebase.gif)
+
+![Google Expeditions Reporter](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/GoogleExpeditionsReporterDemo.gif)
