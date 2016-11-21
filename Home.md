@@ -166,6 +166,20 @@ VR video game developers looking to expand into the EdTech space will be provide
 
 [top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
 
-# 5 Es
+# TUX Map
 
-![5 Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es.png)
+## 5 Es
+
+![5 Es](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-All.png)
+
+### Enter
+
+![5 Es Enter](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Enter.png)
+
+### Engage
+
+![5 Es Engage](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Engage.png)
+
+### Extend
+
+![5 Es Extend](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Extend.png)
