@@ -188,10 +188,20 @@ In this case, a student is tasked with building the water molecule H<sub>2</sub>
 
 ## Firebase Cloud Module
 
+While the student is using the VR application, it is collecting various points of data such as: total time spent on an assignment, tasks completed out of the total list of tasks, steps taken, _et cetera_. This information is sent to a real time database built using Google's own Firebase cloud platform. 
+
 ![Firebase](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/Firebase.gif)
+
+Using this NoSQL database, information can be stored in any structure.
 
 ## Google Expeditions Reporter App
 
+Information stored in Firebase is sent to the teacher's device running the main component of the solution: Google Expeditions Reporter.
+
 ![Google Expeditions Reporter](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/GoogleExpeditionsReporterDemo.gif)
+
+As soon as the student finishes the challenge and the information is relayed through the Firebase database and back to the Reporter application, the list of students who completed it is updated.
+
+To view detailed information about the student's performance, the teacher clicks on the name and is then presented with various points of data and metrics.
 
 [top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
