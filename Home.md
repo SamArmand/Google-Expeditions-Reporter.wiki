@@ -166,8 +166,6 @@ VR video game developers looking to expand into the EdTech space will be provide
 
 ![5 Es Enter](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Enter.png)
 
-[top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
-
 ### Engage
 
 ![5 Es Engage](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/5Es-Engage.png)
@@ -182,7 +180,11 @@ VR video game developers looking to expand into the EdTech space will be provide
 
 ## VR Application
 
+The solution starts with any virtual reality (VR) educational technology application. In this use case, we focus on chemistry. After teaching a class on some topic, the teacher instructs students to complete a VR assignment.
+
 ![Chemistry VR](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/ChemistryVR.gif)
+
+In this case, a student is tasked with building the water molecule H<sub>2</sub>O. The student completes the task then submits the assignment. 
 
 ## Firebase Cloud Module
 
