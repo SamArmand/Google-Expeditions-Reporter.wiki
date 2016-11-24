@@ -45,8 +45,6 @@ This week I will:
 
 ## 2 Weeks Behind
 
-This week I:
-
 Over the past two weeks, I:
 
 * formed the **product loop**.
