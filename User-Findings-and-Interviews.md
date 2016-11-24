@@ -21,6 +21,6 @@ Before pivoting to the reporting application, we conducted user tests with a low
 
 | User   | Rating (1-5) | Feedback                                                                                                                                                                                      |
 |--------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| User 1 | 3.5          | Students should also be getting visual feedback - not just the teacher. Perhaps a web/browser application would be better than native mobile.                                                 |
+| User 1 | 3.5          | Students should also be getting visual feedback - not just the teacher. <br/> Perhaps a web/browser application would be better than native mobile.                                                 |
 | User 2 | 4.5          | The overall UI should be more polished.                                                                                                                                                       |
-| User 3 | 3.75         | Good! I think it's very useful. There should be some validation on the content that supports this application. You don't want inaccurate chemistry terminology like in your demo application. |
+| User 3 | 3.75         | Good! I think it's very useful. <br/> There should be some validation on the content that supports this application. <br/> You don't want inaccurate chemistry terminology like in your demo application. |
