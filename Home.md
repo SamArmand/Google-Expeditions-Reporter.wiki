@@ -209,3 +209,7 @@ As soon as the student finishes the challenge and the information is relayed thr
 To view detailed information about the student's performance, the teacher clicks on the name and is then presented with various points of data and metrics.
 
 [top](https://github.com/SamArmand/Google-Expeditions-Reporter/wiki)
+
+# Punch List
+
+![Punch List](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/PunchList.png)
