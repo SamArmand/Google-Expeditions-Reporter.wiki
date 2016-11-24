@@ -4,7 +4,7 @@ Before pivoting to the reporting application, we conducted user tests with a low
 
 ![User Testing 1](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/UserTesting1.png)
 
-[Watch Video](https://vimeo.com/192886122)
+### [Watch Video](https://vimeo.com/192886122)
 
 ## Log
 
@@ -24,7 +24,7 @@ I interviewed Julia Pavan, a school teacher in Montreal who has taught sciences 
 
 ![Interview](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/Interview.png)
 
-[Watch Video](https://vimeo.com/192172319)
+### [Watch Video](https://vimeo.com/192172319)
 
 # User Testing 2
 
