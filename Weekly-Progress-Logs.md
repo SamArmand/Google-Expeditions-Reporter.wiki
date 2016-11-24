@@ -40,3 +40,31 @@ This week I will:
     * These will be high-fidelity and I will get started on implementing them.
 * get started with **user findings** and logs.
 * attempt to complete the **homework** for this week to the best of my ability.
+
+# Weeks 2, 3, and Sprint
+
+## 2 Weeks Behind
+
+This week I:
+
+Over the past two weeks, I:
+
+* formed the **product loop**.
+* estimated the **market size** for this product.
+* created a **go-to-market strategy**.
+* fleshed out a **TUX Map** for the product.
+    * This includes 3 screens for **Enter**, **Engage**, and **Extend**.
+* completed a Sprint.
+* made minor changes to the **architecture diagram**.
+    * I updated the versions of software dependencies.
+* completed a **NCP**.
+    * These are just GIFs for now but will include textual descriptions soon.
+
+## Week forward
+
+This week I will:
+
+* complete the NCP description as required.
+* prepare for the final presentation on November 22.
+* include my legacy **user findings** as well as try to conduct 3 more tests for more findings.
+* complete the **punch list**.
