@@ -58,7 +58,7 @@ Over the past two weeks, I:
 * completed a **NCP**.
     * These are just GIFs for now but will include textual descriptions soon.
 
-## Week forward
+## Week Ahead
 
 This week I will:
 
