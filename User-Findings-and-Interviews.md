@@ -16,3 +16,11 @@ Before pivoting to the reporting application, we conducted user tests with a low
 | User 4 | 4            | What would happen if I did it wrong? <br/> Will other combinations not bond?                                                                                                                                 |
 | User 5 | 2            | The placement of atoms should not be random.<br/>  The order of bonding should also matter.<br/>  The actual reaction should be visible.<br/>  Angle around atoms are important in chemistry.<br/>  It's all about aesthetics. |
 | User 6 | 5            | Feedback animations should be more evident.                                                                                                                                                            |
+
+# User Testing 2
+
+| User   | Rating (1-5) | Feedback                                                                                                                                                                                      |
+|--------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| User 1 | 3.5          | Students should also be getting visual feedback - not just the teacher. Perhaps a web/browser application would be better than native mobile.                                                 |
+| User 2 | 4.5          | The overall UI should be more polished.                                                                                                                                                       |
+| User 3 | 3.75         | Good! I think it's very useful. There should be some validation on the content that supports this application. You don't want inaccurate chemistry terminology like in your demo application. |
