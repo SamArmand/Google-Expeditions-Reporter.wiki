@@ -17,6 +17,15 @@ Before pivoting to the reporting application, we conducted user tests with a low
 | User 5 | 2            | The placement of atoms should not be random.<br/>  The order of bonding should also matter.<br/>  The actual reaction should be visible.<br/>  Angle around atoms are important in chemistry.<br/>  It's all about aesthetics. |
 | User 6 | 5            | Feedback animations should be more evident.                                                                                                                                                            |
 
+
+# Interview
+
+I interviewed Julia Pavan, a school teacher in Montreal who has taught sciences to elementary and middle-school students. She confirmed that she would need some kind of application where she can view reports on a student's activity with a VR application.
+
+![Interview](https://github.com/SamArmand/Google-Expeditions-Reporter/blob/master/Artifacts/Interview.png)
+
+[Watch Video](https://vimeo.com/192172319)
+
 # User Testing 2
 
 | User   | Rating (1-5) | Feedback                                                                                                                                                                                      |
